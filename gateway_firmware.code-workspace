@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "gateway_firmware"
+		},
+		{
+			"name": "node_firmware",
+			"path": "node_firmware"
+		}
+	],
+	"settings": {}
+}
